@@ -1,1 +1,1 @@
-{"license":"MIT","name":"u-kiencx-explain-make-fun-to-a-grandma-61a5cf38","private":true,"type":"module"}
+{"description":"make.fun entry: one warm sentence explaining make.fun to a grandma, judged by z-ai/glm-5.3-flash.","license":"MIT","main":"main.ts","name":"u-kiencx-explain-make-fun-to-a-grandma-61a5cf38","private":true,"scripts":{"start":"node main.ts"},"type":"module","version":"1.0.0"}
